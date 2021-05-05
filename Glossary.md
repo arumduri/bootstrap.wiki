@@ -1,5 +1,11 @@
-|| English || 한국어 ||
-|| Accessibility || 접근성 ||
+| English | 한국어 |
+|---|---|
+| Accessibility | 접근성 |
+
+***
+
 
 Do Not Translate:
-|| Bootstrap ||
+| English |
+|---|
+| Bootstrap |
