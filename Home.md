@@ -1,1 +1,1 @@
-* [Glossary (용어집)](../Glossary)
+* [Glossary (용어집)](../wiki/Glossary)
