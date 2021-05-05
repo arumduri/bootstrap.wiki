@@ -1,4 +1,4 @@
-Work In Progress
+Glossary:
 
 | English | 한국어 |
 |---|---|
@@ -6,8 +6,8 @@ Work In Progress
 
 ***
 
-
 Do Not Translate:
+
 | English |
 |---|
 | Bootstrap |
