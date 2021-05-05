@@ -1,1 +1,1 @@
-Welcome to the bootstrap wiki!
+* [Glossary (용어집)](../Glossary)
