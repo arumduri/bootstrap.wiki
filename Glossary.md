@@ -9,6 +9,7 @@
 | Breakpoint | 중단자 |
 | Width | 너비 |
 | Breakpoint | 중단자 |
+| Modifier | 제어자 |
 
 ***
 
