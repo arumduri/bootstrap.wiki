@@ -6,6 +6,9 @@
 | Table | 표 |
 | Modifier | 수정자 |
 | Contents | 구성 요소 |
+| Breakpoint | 중단자 |
+| Width | 너비 |
+| Breakpoint | 중단자 |
 
 ***
 
@@ -14,4 +17,3 @@ Do Not Translate:
 | English |
 |---|
 | 고유명사 (예: Bootstrap, Twitter, Bootstrap Icons, GitHub) |
-| Reboot |
