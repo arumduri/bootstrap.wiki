@@ -10,6 +10,10 @@
 | Width | 너비 |
 | Breakpoint | 중단자 |
 | Modifier | 제어자 |
+| Margin | 마진 |
+| Padding | 패딩 |
+| Gap | 갭 |
+| Helper | 도우미 |
 
 ***
 
